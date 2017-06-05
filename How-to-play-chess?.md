@@ -1,0 +1,1 @@
+The first thing you need to understand when learning how to place chess are the rules of the game.
